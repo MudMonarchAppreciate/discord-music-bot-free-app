@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/VMFq471UnhwSDtG62">
+<a href="https://share.google/RZSYL6JPo1k8Agmlp">
   <img src="https://img.shields.io/badge/🤖_INVITE_BOT-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=3D4AB8" alt="Invite Bot" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/VMFq471UnhwSDtG62">
+<a href="https://share.google/RZSYL6JPo1k8Agmlp">
   <img src="https://img.shields.io/badge/📥_GET_SOURCE-00A8FC?style=for-the-badge&logo=github&logoColor=white&labelColor=007BB5" alt="Get Source" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/VMFq471UnhwSDtG62">
+<a href="https://share.google/RZSYL6JPo1k8Agmlp">
   <img src="https://img.shields.io/badge/📚_DOCS-3BA55D?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=2A7A43" alt="Docs" height="45"/>
 </a>
 
@@ -153,13 +153,13 @@ Found a bug? Want a new command or another source?
 
 <div align="center">
 
-<a href="https://share.google/VMFq471UnhwSDtG62">
+<a href="https://share.google/RZSYL6JPo1k8Agmlp">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/VMFq471UnhwSDtG62">
+<a href="https://share.google/RZSYL6JPo1k8Agmlp">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-5865F2?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/VMFq471UnhwSDtG62">
+<a href="https://share.google/RZSYL6JPo1k8Agmlp">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-3BA55D?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
